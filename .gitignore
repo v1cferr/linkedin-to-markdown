@@ -11,3 +11,5 @@ wheels/
 
 # Local LinkedIn session state
 linkedin_state.json
+
+output
