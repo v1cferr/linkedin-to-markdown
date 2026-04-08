@@ -1,9 +1,20 @@
 [project]
-name = "linkedin"
+name = "linkedin-to-markdown"
 version = "0.1.0"
-description = "Add your description here"
+description = "Exporta um perfil do LinkedIn para Markdown usando Playwright e uv"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "playwright>=1.58.0",
 ]
+
+[project.scripts]
+linkedin-login = "save_linkedin_session:main"
+linkedin-export = "linkedin_to_markdown:main"
+
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
